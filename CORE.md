@@ -1,4 +1,3 @@
-# CORE
 
 Controls global XP behavior and orb removal.
 

@@ -18,7 +18,7 @@
 # Core + Main Config File
 -  The core system manages global XP behavior and determines whether the mod is active.
 
-- Current "ConfigVersion": "2.0"
+- Current "ConfigVersion": "3.0"
 
 Main config file -> `config.json`:
 
@@ -37,7 +37,8 @@ Main config file -> `config.json`:
 | `maxAnvilRepairCost` | int | 40 | Maximum XP levels cap in anvil repair |
 
 
-<img width="813" height="524" alt="image" src="https://github.com/user-attachments/assets/94fc9894-9e13-4b58-8e8b-e258f1e97591" />
+<img width="824" height="496" alt="image" src="https://github.com/user-attachments/assets/63045f62-0262-449e-88ab-8d986fdf07e1" />
+
 
 
 

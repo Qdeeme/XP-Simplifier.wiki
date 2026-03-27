@@ -31,7 +31,7 @@ Main config file -> `config.json`:
 | `xpSmeltingEnabled` | boolean | `true` | Enable/disable XP from smelting/cooking |
 | `tradingXpEnabled` | boolean | `true` | Enable/disable XP from trading with merchants |
 | `tradingPlayerXp` | String | on | **`"on"`** Use custom mod XP values from `Trading.json` assigned to `"playerXp"`. / **`"vanilla"`** Use vanilla Minecraft XP rules. / **`"off"`** No XP granted to player |
-| `merchantXp` | String | on | **`"on"`** Use custom mod XP values from `Trading.json` assigned to `"merchantXp"`. / **`"off"`** Use vanilla Minecraft XP rules. If you want to cancel the XP gaining by merchants, set `Fixed` values as `0` inside `Trading.json` file |
+| `merchantXp` | String | off | **`"on"`** Use custom mod XP values from `Trading.json` assigned to `"merchantXp"`. / **`"off"`** Use vanilla Minecraft XP rules. If you want to cancel the XP gaining by merchants, set `Fixed` values as `0` inside `Trading.json` file |
 | `xpRepairEnabled` | boolean | `true` | Enable/disable the mending rework anvil repair system |
 | `durabilityPerLevel` | int | 100 | Durability restored per XP level |
 | `maxAnvilRepairCost` | int | 40 | Maximum XP levels cap in anvil repair |

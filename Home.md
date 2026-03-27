@@ -22,3 +22,8 @@ provides fine-grained control over Minecraft's experience system by:
 | 1.20.5 + 1.20.6 | 1.0.2 | - |
 | 1.20.2 + 1.20.4 | 1.0.2 | - |
 | 1.20.0 + 1.20.1 | 1.0.2 | - | 
+
+
+*NOTE:*
+* - VERSIONS 1.0.+ : *
+* - Once updated to newer version -> create a backup of your existing configs and delete whole folder. Let the mod initialize the defaults and then replace all new maps with yours but be careful, few changes were made to versions 1.1+ :)*

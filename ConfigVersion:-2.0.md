@@ -182,7 +182,7 @@ XP granted to players and merchants (villagers) from successful trades.
 **Merchant XP Mode** (`merchantXp` -> config.json):
 - `"on"`: Custom XP from `Trading.json`
 - `"off"`: Vanilla per offer values
-*NOTE : If you want to disable gaining XP by merchant, set `"type": "Fixed", "fixed": 0`*
+- *NOTE : If you want to disable gaining XP by merchant, keep the `merchantXp` -> `"on"` and set -> `"type": "Fixed", "fixed": 0`*
 
 
 # Mending Rework

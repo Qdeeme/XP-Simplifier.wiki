@@ -247,16 +247,16 @@ Fixed Example:
 # FAQ
 
 **Q: Do I need to restart for config changes?**
-A: Yes. All configuration files require a restart to take effect.
+- A: Yes. All configuration files require a restart to take effect.
 
 **Q: Can I use decimal XP for mining?**
-A: No, only smelting supports decimal values. Mining/mob XP must be integers.
+- A: No, only smelting supports decimal values. Mining/mob XP must be integers.
 
 **Q: How do I prevent XP duplication?**
-A: Keep all booleans default, all vanilla sources are handled by default.
+- A: Keep all booleans default, all vanilla sources are handled by default.
 
 **Q: Do experience bottles work without entity XP enabled?**
-A: No, experience bottles are treated as entities, so they require `entityKillXpEnabled: true`.
+- A: No, experience bottles are treated as entities, so they require `entityKillXpEnabled: true`.
 
 **Q: What about modded content?**
-A: All modded blocks needs to be added to the config -> Blocks.json, even ores because the mod doesn't handle vanilla fallback. All entities should work fine and Smelting/Cooking too.
+- A: All modded blocks needs to be added to the config -> Blocks.json, even ores because the mod doesn't handle vanilla fallback. All entities should work fine and Smelting/Cooking too.

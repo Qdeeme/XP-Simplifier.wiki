@@ -1,11 +1,11 @@
-Controls global XP behavior and orb removal.
+Controls XP ORBS spawn.
+Keep in mind, that vanilla XP depends on orbs, disabling the spawn breaks all experience-based mechanics like mending/enchanting.
 
 ## Options
 
-"blockBreakXpEnabled": true | false
-"entityKillXpEnabled": true | false
+ - "orbsEnabled": true | false
 
 ## Behavior
 
-- If either is true → XP orbs are disabled
-- If both are false → mod is disabled to avoid XP duplication
+- true -> XP orbs spawn normally
+- false -> Disable XP orbs spawn

@@ -19,9 +19,9 @@ provides fine-grained control over Minecraft's experience system by:
 | ------------------ |---------------- |-----------|
 | 1.21.2+ | no support        |  - |
 | 1.21 + 1.21.1 | 1.1.3 | ConfigVersion: 3.0 |
-| 1.20.5 + 1.20.6 | 1.0.2 | - |
-| 1.20.2 + 1.20.4 | 1.0.2 | - |
-| 1.20.0 + 1.20.1 | 1.0.2 | - | 
+| 1.20.5 + 1.20.6 | 1.1.3 | ConfigVersion: 3.0 |
+| 1.20.2 + 1.20.4 | 1.1.3 | ConfigVersion: 3.0 |
+| 1.20.0 + 1.20.1 | 1.1.3 | ConfigVersion: 3.0 | 
 
 
 *NOTE:*

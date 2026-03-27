@@ -253,7 +253,7 @@ Fixed Example:
 - A: No, only smelting supports decimal values. Mining/mob XP must be integers.
 
 **Q: How do I prevent XP duplication?**
-- A: Keep all booleans default, all vanilla sources are handled by default.
+- A: Keep all values inside main `config.json` default, all vanilla sources are handled by default.
 
 **Q: Do experience bottles work without entity XP enabled?**
 - A: No, experience bottles are treated as entities, so they require `entityKillXpEnabled: true`.

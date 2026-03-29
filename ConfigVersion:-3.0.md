@@ -117,7 +117,7 @@ XP rewarded for harvesting fully-grown crops.
    }
 }
 ```
-ConfigVersion: 2.0
+ConfigVersion: 3.0
  - **XP is only granted when a crop reaches FULL MATURITY** (final growth stage).
  - Breaking a partially-grown crop grants no XP.
  - May not work with mods like `RightClickHarvest`.
@@ -184,13 +184,14 @@ XP granted to players and merchants (villagers) from successful trades.
 - `"on"`: Custom XP from `Trading.json`
 - `"off"`: Vanilla per offer values
 - *NOTE : If you want to disable gaining XP by merchant, keep the `merchantXp` -> `"on"` and set -> `"type": "Fixed", "fixed": 0`*
+- *NOTE 2 : Keep in mind that every single merchant needs to be set separately, if your modpack adds new merchants -> add them to `Trading.json` config.*
 
 
 # Mending Rework
 
 A replacement for vanilla Mending that works without XP orbs via Anvil repairs.
 - Uses XP levels directly in anvil to repair the item.
-- Works even if orbs are enabled.
+- Works even if orbs are disabled.
 
 
 | Setting | Default | Purpose |
@@ -244,6 +245,31 @@ Fixed Example:
 }
 ```
 
+If you want to completely disable XP gaining -> even merchants:
+
+```json
+{
+  "orbsEnabled": false,
+  "blockBreakXpEnabled": false,
+  "cropXpEnabled": false,
+  "entityKillXpEnabled": false,
+  "xpSmeltingEnabled": false,
+  "tradingXpEnabled": true,
+  "tradingPlayerXp": "off",
+  "merchantXp": "on",
+}
+```
+Then set all types of `"merchantXp"` inside `"Trading.json"` file as `"Fixed"` and values to `"fixed": 0`:
+```json
+...(existing code)
+ "merchantXp": {
+          "type": "Fixed",
+          "fixed": 0
+        }
+}
+```
+This prevents gaining XP even by merchants so no further leveling-up / new offers.
+Keep in mind that every single merchant needs to be set separately, if your modpack adds new merchants -> add them to `Trading.json` config.
 
 # FAQ
 

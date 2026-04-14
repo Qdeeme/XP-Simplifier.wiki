@@ -13,7 +13,7 @@ provides fine-grained control over Minecraft's experience system by:
 
 ***
 
-### SUPPORTED VERSIONS 
+### SUPPORTED VERSIONS (FABRIC)
 
 ### MOD VERSION: 1.1.3
 | Minecraft version | Mod Version | Config version |

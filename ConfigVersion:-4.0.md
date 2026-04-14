@@ -45,7 +45,8 @@ Main config file -> `config.json`:
 
 
 
-<img width="824" height="496" alt="image" src="https://github.com/user-attachments/assets/63045f62-0262-449e-88ab-8d986fdf07e1" />
+<img width="979" height="626" alt="image" src="https://github.com/user-attachments/assets/4c6a9845-b658-458d-873c-42859bd8a3b6" />
+
 
 
 

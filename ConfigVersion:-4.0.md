@@ -394,8 +394,8 @@ Keep in mind that every single merchant needs to be set separately, if your modp
 - A: Since the mods supports only 2 modes -> `"simple"` and `"vanilla"`, there's no XP duplication.
 
 **Q: What about negative values while braking blocks/killing entities?**
-- A: If `"OrbMode"` -> `"simple"`, all actions (despite smelting) accept negative values so players can be punished for killing entities like villagers or so.
-     Keep in mind that while setting up negative values -> `"min"` must be lower than `"max"`.
+- A: If `"OrbMode"` -> `"simple"`, all actions (despite smelting/grinding) accept negative values so players can be punished for killing entities like villagers or so.
+- Keep in mind that while setting up negative values -> `"min"` must be lower than `"max"` unless `"max"` is positive.
 
 **Q: Do experience bottles work without entity XP enabled?**
 - A: No, experience bottles are treated as entities, so they require `entityXpMode: "vanilla" || "on"`.

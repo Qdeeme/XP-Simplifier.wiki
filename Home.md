@@ -15,6 +15,7 @@ provides fine-grained control over Minecraft's experience system by:
 
 ### SUPPORTED VERSIONS 
 
+ - MOD VERSION: 1.1.3
 | Minecraft version | Mod Version | Config version |
 | ------------------ |---------------- |-----------|
 | 1.21.2+ | no support        |  - |
@@ -24,6 +25,16 @@ provides fine-grained control over Minecraft's experience system by:
 | 1.20.0 + 1.20.1 | 1.1.3 | ConfigVersion: 3.0 | 
 
 
+ - MOD VERSION: 1.2.4
+| Minecraft version | Mod Version | Config version |
+| ------------------ |---------------- |-----------|
+| 1.21.2+ | no support        |  - |
+| 1.21 + 1.21.1 | 1.2.4 | ConfigVersion: 4.0 |
+| 1.20.5 + 1.20.6 | 1.2.4 | ConfigVersion: 4.0 |
+| 1.20.2 + 1.20.4 | 1.2.4 | ConfigVersion: 4.0 |
+| 1.20.0 + 1.20.1 | 1.2.4 | ConfigVersion: 4.0 | 
+
+
 *NOTE:*
  - VERSIONS 1.0.+ :
-* - Once updated to newer version -> create a backup of your existing configs and delete whole folder. Let the mod initialize the defaults and then replace all new maps with yours but be careful, few changes were made to versions 1.1+ :)
+* - Once updated to newer version -> create a backup of your existing configs and delete whole folder. Let the mod initialize the defaults and then replace all new maps with yours but be careful, few changes were made to versions 1.>0 :)

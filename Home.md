@@ -39,4 +39,4 @@ provides fine-grained control over Minecraft's experience system by:
 
 *NOTE:*
  - VERSIONS 1.0.+ :
-* - Once updated to newer version -> create a backup of your existing configs and delete whole folder. Let the mod initialize the defaults and then replace all new maps with yours but be careful, few changes were made to versions 1.>0 :)
+* - Once updated to newer version -> create a backup of your existing configs and delete whole folder. Let the mod initialize the defaults and then replace all new maps with yours but be careful, few changes were made to versions 1.+ :)

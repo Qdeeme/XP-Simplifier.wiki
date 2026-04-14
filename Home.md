@@ -15,7 +15,7 @@ provides fine-grained control over Minecraft's experience system by:
 
 ### SUPPORTED VERSIONS 
 
- - MOD VERSION: 1.1.3
+### MOD VERSION: 1.1.3
 | Minecraft version | Mod Version | Config version |
 | ------------------ |---------------- |-----------|
 | 1.21.2+ | no support        |  - |
@@ -25,7 +25,9 @@ provides fine-grained control over Minecraft's experience system by:
 | 1.20.0 + 1.20.1 | 1.1.3 | ConfigVersion: 3.0 | 
 
 
- - MOD VERSION: 1.2.4
+
+
+ ### MOD VERSION: 1.2.4
 | Minecraft version | Mod Version | Config version |
 | ------------------ |---------------- |-----------|
 | 1.21.2+ | no support        |  - |

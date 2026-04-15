@@ -31,7 +31,7 @@ Main config file -> `config.json`:
 | `ConfigVersion` | - | `4.0` | Current config version |
 | `orbMode` | String | `vanilla` | If `vanilla`, XP orbs spawn normally; if `simple`, orbs are prevented and XP gaining becomes simplified -> direct |
 | `blockXpMode` | String | `vanilla` | **`on`** -> enables custom config values, if not in config -> default/**`vanilla`** -> default fallback for all blocks/**`off`** -> no XP granted |
-| `cropXpMode` | String | `off` | **`on`** -> enables custom config values even in `"vanilla"` orbMode, if not in config -> default/**`off`** -> like vanilla, no XP granted |
+| `cropXpMode` | String | `off` | **`on`** -> enables custom config values even in `"vanilla"` orbMode, if not in config -> default/**`off`** -> like vanilla, no XP granted / no "vanilla" mode since crops don't drop xp |
 | `entityXpMode` | String | `vanilla` | **`on`** -> enables custom config values, if not in config -> default/**`vanilla`** -> default fallback for all killed entities/**`off`** -> no XP granted |
 | `breedingXpMode` | String | `vanilla` | **`on`** -> enables custom config values based on what has been bred, if not in config -> default (1-6)/**`vanilla`** -> default fallback for all bred animals (1-6)/**`off`** -> no XP granted |
 | `fishingXpMode` | String | `vanilla` | **`on`** -> enables custom config values based on CATCH_ID, if not in config -> default(1-6)/**`vanilla`** -> default fallback for fishing (1-6)/**`off`** -> no XP granted |
@@ -394,7 +394,7 @@ Keep in mind that every single merchant needs to be set separately, if your modp
 - A: Since the mods supports only 2 modes -> `"simple"` and `"vanilla"`, there's no XP duplication.
 
 **Q: What about negative values while braking blocks/killing entities?**
-- A: If `"OrbMode"` -> `"simple"`, all actions (despite smelting/grinding) accept negative values so players can be punished for killing entities like villagers or so.
+- A: If `"OrbMode"` -> `"simple"`, all actions (despite smelting) accept negative values so players can be punished for killing entities like villagers or so.
 - Keep in mind that while setting up negative values -> `"min"` must be lower than `"max"` unless `"max"` is positive.
 
 **Q: Do experience bottles work without entity XP enabled?**

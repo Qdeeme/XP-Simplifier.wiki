@@ -228,6 +228,8 @@ XP reward for grinding based on the Enchantment ID.
 n = enchantment_id(config_value * enchantment_level)
 n1 + n2 + ... = totalXP
 ```
+<img width="1652" height="268" alt="image" src="https://github.com/user-attachments/assets/d8324419-20dd-4e44-bd2f-e6ac1d22d0bf" />
+
 
 
 

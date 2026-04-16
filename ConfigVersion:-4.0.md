@@ -20,7 +20,7 @@
 
 # Core + Main Config File
 -  The core system manages global XP behavior and determines whether the source is active.
--  `"on"` modes + custom values works while `vanilla` behaviour too.
+-  `"on"` modes + custom values works while `vanilla` behavior too.
 
 - Current "ConfigVersion": "4.0"
 

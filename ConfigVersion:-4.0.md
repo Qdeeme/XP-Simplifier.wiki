@@ -30,15 +30,15 @@ Main config file -> `config.json`:
 |---------|------|---------|---------|
 | `ConfigVersion` | - | `4.0` | Current config version |
 | `orbMode` | String | `vanilla` | If `vanilla`, XP orbs spawn normally; if `simple`, orbs are prevented and XP gaining becomes simplified -> direct |
-| `blockXpMode` | String | `vanilla` | **`on`** -> enables custom config values, if not in config -> default/**`vanilla`** -> default fallback for all blocks/**`off`** -> no XP granted |
-| `cropXpMode` | String | `off` | **`on`** -> enables custom config values even in `"vanilla"` orbMode, if not in config -> default/**`off`** -> like vanilla, no XP granted / no "vanilla" mode since crops don't drop xp |
-| `entityXpMode` | String | `vanilla` | **`on`** -> enables custom config values, if not in config -> default/**`vanilla`** -> default fallback for all killed entities/**`off`** -> no XP granted |
-| `breedingXpMode` | String | `vanilla` | **`on`** -> enables custom config values based on what has been bred, if not in config -> default (1-6)/**`vanilla`** -> default fallback for all bred animals (1-6)/**`off`** -> no XP granted |
-| `fishingXpMode` | String | `vanilla` | **`on`** -> enables custom config values based on CATCH_ID, if not in config -> default(1-6)/**`vanilla`** -> default fallback for fishing (1-6)/**`off`** -> no XP granted |
-| `grindstoneXpMode` | String | `vanilla` | **`on`** -> enables custom config values based on Enchantment_ID, if not in config -> default/**`vanilla`** -> default fallback/**`off`** -> no XP granted |
+| `blockXpMode` | String | `vanilla` | **`on`** -> enables custom config values, if not in config -> default / **`vanilla`** -> default fallback for all blocks / **`off`** -> no XP granted |
+| `cropXpMode` | String | `off` | **`on`** -> enables custom config values even in `"vanilla"` orbMode, if not in config -> default / **`off`** -> like vanilla, no XP granted / no "vanilla" mode since crops don't drop xp |
+| `entityXpMode` | String | `vanilla` | **`on`** -> enables custom config values, if not in config -> default / **`vanilla`** -> default fallback for all killed entities / **`off`** -> no XP granted |
+| `breedingXpMode` | String | `vanilla` | **`on`** -> enables custom config values based on what has been bred, if not in config -> default (1-6) / **`vanilla`** -> default fallback for all bred animals (1-6) / **`off`** -> no XP granted |
+| `fishingXpMode` | String | `vanilla` | **`on`** -> enables custom config values based on CATCH_ID, if not in config -> default(1-6 / **`vanilla`** -> `"Global_Fishing"` values from `Fishing.json` are taken / **`off`** -> no XP granted |
+| `grindstoneXpMode` | String | `vanilla` | **`on`** -> enables custom config values based on Enchantment_ID, if not in config -> default / **`vanilla`** -> default fallback / **`off`** -> no XP granted |
 | `smeltingXpMode` | String | `vanilla` | **`"on"`** Use custom XP values from `Smelting.json` assigned to `product/result`, if not in config -> default. / **`"vanilla"`** Use vanilla Minecraft XP rules. / **`"off"`** No XP from smelting |
 | `tradingPlayerXp` | String | `vanilla` | **`"on"`** Use custom XP values from `Trading.json` assigned to `"playerXp"`, if not in config -> default. / **`"vanilla"`** Use vanilla Minecraft XP rules. / **`"off"`** No XP granted to player |
-| `merchantXp` | String | `vanilla` | **`"on"`** Use custom XP values from `Trading.json` assigned to `"merchantXp"`, if not in config -> default. / **`"vanilla"`** Use vanilla Minecraft XP rules./**`off`** disable XP gaining by merchants |
+| `merchantXp` | String | `vanilla` | **`"on"`** Use custom XP values from `Trading.json` assigned to `"merchantXp"`, if not in config -> default. / **`"vanilla"`** Use vanilla Minecraft XP rules. / **`off`** disable XP gaining by merchants |
 | `xpRepairEnabled` | boolean | `true` | Enable/disable the mending rework anvil repair system |
 | `durabilityPerLevel` | int | 100 | Durability restored per XP level |
 | `maxAnvilRepairCost` | int | 40 | Maximum XP levels cap in anvil repair |
@@ -138,7 +138,7 @@ XP rewarded for killing entities (mobs, bosses, etc).
  - How It Works ?
 
 1. When an entity is killed, the mod checks which `entityXpMode` is active
-2. Looks up the entity ID
+2. Looks up the entity ID inside the `"Entities.json"` file , if not found -> default.
 3. The XP value is retrieved and spawned or applied to the killer (No XP shared between attackers)
 4. Enchanting bottles require this feature to function
 
@@ -166,7 +166,7 @@ XP reward for breeding entities (Animals-only/ villagers don't work).
  - How It Works ?
 
 1. When an animal is bred, the mod checks which `breedingXpMode` is active
-2. Looks up the entity ID
+2. Looks up the entity ID inside the `"Breeding.json"` file , if not found -> default.
 3. The XP value is retrieved and spawned or applied to the breeder
 
 
@@ -193,7 +193,7 @@ XP reward for fishing based on the Catch ID.
  - How It Works ?
 
 1. When you reel-in the bobber, the mod checks which `fishingXpMode` is active
-2. If `"on"` -> XP depends on Catch_ID inside the `Fishing.json` file. If `"vanilla"` -> XP depends on `"Global Fishing"` field inside the `Fishing.json` file. If `"off"` -> no XP spawned/granted.
+2. If `"on"` -> XP depends on Catch_ID inside the `Fishing.json` file, if not found -> default (1-6). If `"vanilla"` -> XP depends on `"Global_Fishing"` field inside the `Fishing.json` file. If `"off"` -> no XP spawned/granted.
 3. The XP value is retrieved and spawned or applied to the fisherman
 
 
@@ -219,7 +219,7 @@ XP reward for grinding based on the Enchantment ID.
  - How It Works ?
 
 1. When an enchanted items is put into grindstone, the mod checks which `grindstoneXpMode` is active
-2. If `"on"` and enchanted item grinded -> looks up the enchantment IDs + level and calculates the XP.
+2. If `"on"` and enchanted item grinded -> looks up the enchantment IDs + level and calculates the XP, if not found -> default formula.
 3. The total XP value is retrieved and spawned or applied to the player.
 
 ### Formula:
@@ -251,9 +251,9 @@ XP rewarded for smelting/cooking items in furnaces/smokers/blast_furnaces.
 - How It Works ?
 
 1. When an item is smelted/cooked, quick check for `mode` assigned.
-2. If `"on"` -> once items taken out -> looks up the product ID (result) inside the `Smelting.json`, calculates the map and spawns/grants xp. If `"vanilla"` -> default rules/values. If `"off"` -> no xp is stored inside the furnace block. 
+2. If `"on"` -> once items taken out -> looks up the product ID (result) inside the `Smelting.json`, calculates the map and spawns/grants xp (if not in config -> default). If `"vanilla"` -> default rules/values. If `"off"` -> no xp is stored inside the furnace block. 
 
-*NOTE:* *XP stored inside the furnace block depends on the map of recipes used and all calculation happens once items taken... It means that no custom xp is persistent. Once changed before block destroyed/items taken -> new values will be assigned. 
+*NOTE:* *XP stored inside the furnace block depends on the map of recipes used and all calculation happens once items taken... It means that no custom xp is persistent. If config values has been changed before block destroyed/items taken -> new values will be assigned. 
 
 
 # Trading
@@ -292,15 +292,15 @@ XP granted to players and merchants (villagers) after successful trades.
 
 
 **Player XP Mode** (`tradingPlayerXp` -> config.json):
-- `"on"`: Custom XP from `Trading.json`
+- `"on"`: Custom XP from `Trading.json`, if not in config -> default.
 - `"vanilla"`: Vanilla Minecraft (3-6 XP per trade)
 - `"off"`: No XP granted
 
 **Merchant XP Mode** (`merchantXp` -> config.json):
-- `"on"`: Custom XP from `Trading.json`
+- `"on"`: Custom XP from `Trading.json`, if not in config -> default.
 - `"vanilla`": Default rules
 - `"off"`: No xp is granted after trade (first one always vanilla)
-- *NOTE : Keep in mind that every single merchant needs to be set up separately, if your modpack adds new merchants -> add them to `Trading.json` config.*
+- *NOTE : Keep in mind that every single merchant needs to be set up separately, if your modpack adds new merchants and you care about values -> add them to `Trading.json` config.*
 
 
 # Mending Rework

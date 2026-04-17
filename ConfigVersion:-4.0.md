@@ -390,7 +390,7 @@ Keep in mind that every single merchant needs to be set separately, if your modp
 - A: Yes. All configuration files require a restart to take effect.
 
 **Q: Can I use decimal XP for mining?**
-- A: No, only smelting supports decimal values. Blocks/Entities/Fishing/Breeding/Trading must be integers.
+- A: No, only smelting supports decimal values. Blocks/Entities/Fishing/Breeding/Trading must be int (whole number).
 
 **Q: How do I prevent XP duplication?**
 - A: Since the mods supports only 2 modes -> `"simple"` and `"vanilla"`, there's no XP duplication.

@@ -8,10 +8,10 @@
 | File | Purpose | Format | Reload |
 |------|---------|--------|--------|
 | `config.json` | Global settings & flags | JSON | Requires restart |
-| `Blocks.json` | BlockID + Block XP values | JSON  | Requires restart |
-| `Entities.json` | EntityID + Entity XP values | JSON | Requires restart |
-| `Crops.json` | CropID + Crop XP values | JSON | Requires restart |
-| `Smelting.json` | ResultID/ProductID + Result XP values | JSON  | Requires restart |
+| `Blocks.json` | BlockID + XP values | JSON  | Requires restart |
+| `Entities.json` | EntityID +  XP values | JSON | Requires restart |
+| `Crops.json` | CropID + XP values | JSON | Requires restart |
+| `Smelting.json` | ResultID/ProductID + XP values | JSON  | Requires restart |
 | `Trading.json` | MerchantID + Trading XP values | JSON | Requires restart |
 | `Breeding.json` | EntityID + XP values | JSON | Requires restart |
 | `Fishing.json` | CatchID + XP values | JSON | Requires restart |
